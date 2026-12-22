@@ -1,0 +1,28 @@
+{
+  "name": "kazui",
+  "version": "0.0.0",
+  "description": "Hi, I'm kazui",
+  "homepage": "https://kazui.dev",
+  "bugs": {
+    "url": "https://github.com/kazui-dev/kazui-dev/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kazui-dev/kazui-dev.git"
+  },
+  "license": "MIT",
+  "author": "Kazui Miwa <contact@kazui.dev>",
+  "type": "module",
+  "bin": {
+    "kazui": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "open": "^11.0.4"
+  }
+}
